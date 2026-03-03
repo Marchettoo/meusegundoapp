@@ -3,4 +3,3 @@ bom eu fiz esse codigo em minha casa comecei depois da segunda entrega nao tenho
 
 
 a minha ideia era fazer uma calculadora simples e pequena com os operadores que o porfessor pediu com fiz de forma gradual mas esqueci de fazer a operação de raiz quadrada entao a coloquei em sala 
-
